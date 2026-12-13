@@ -121,7 +121,7 @@ The UI maps its short names to the original Portuguese column names where necess
 
 ## Limitations
 
-- The target is precipitation above 0.1 mm in the **same hour**; this is not a next-hour forecast.
+- This is a next-hour forecast.
 - The model was trained on Brazilian station measurements. Live API weather estimates, including precipitation and radiation, differ from those measurements; live calibration and generalization outside Brazil have not been validated.
 - The original offline cleaning uses interpolation with future values and estimates nighttime missingness on the full dataset. This may inflate reported evaluation scores. The UI avoids future-value interpolation; this creates a preprocessing mismatch that should be evaluated before operational use.
 - The original notebook tunes some reported classification metrics using the test set. Use a separate validation set for threshold selection in a future revision.
