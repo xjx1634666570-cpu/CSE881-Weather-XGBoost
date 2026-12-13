@@ -66,7 +66,7 @@ south.csv
 southeast.csv
 ```
 
-Start at the Brazilian-data section (the code cell beginning `from pathlib import Path` immediately after “From this cell onward, we would be working with our proper dataset”) and execute the preprocessing cells through `Train/test split, Models that does not take NaN, and Models that take NaN`. Do not run the earlier US-data exploration unless its separate inputs are available. The export creates the sample Parquet files in `processed/`. Then use Option B. The full notebook's feature-importance section additionally expects `columns_description.csv` from the original dataset.
+Start at the Brazilian-data section (the code cell beginning `from pathlib import Path` immediately after “From this cell onward, we would be working with our proper dataset”) and execute the preprocessing cells through `Train/test split, Models that does not take NaN, and Models that take NaN`. Do not run the earlier US-data exploration unless its separate inputs are available. The export creates the sample Parquet files in `processed/`
 
 The raw dataset contains tens of millions of rows; preprocessing requires substantial RAM and disk space. Large files are excluded from Git. If `combined_typed.parquet` is corrupted, delete that cache only after confirming the source CSVs are available, then rerun the data-loading cell.
 
