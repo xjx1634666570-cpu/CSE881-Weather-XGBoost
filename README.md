@@ -135,21 +135,6 @@ python -m unittest discover -s tests -v
 
 Tests use synthetic hourly API-shaped data and a tiny synthetic XGBoost model; they do not verify live API access or the accuracy of a real trained model.
 
-## Publish on GitHub
-
-Create an empty repository and, from this folder, run:
-
-```bash
-git init
-git add .
-git commit -m "Initial CSE 881 weather dashboard"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
-git push -u origin main
-```
-
-Alternatively, upload the contents of the folder using GitHub's web interface (including hidden configuration files). Add the real model JSON once trained, provided you have permission to distribute it. GitHub stores the source code; it does not run Streamlit by itself. To deploy on Streamlit Community Cloud, connect the repository, choose `weather.py` as the app entry point, and include the real model JSON in the repository. Review dataset/model redistribution rights before making the repository public. No project license has been assigned in this package.
-
 ## Data and software
 
 Original analysis: `CSE881.ipynb` (Brazilian regional weather datasets supplied separately).
