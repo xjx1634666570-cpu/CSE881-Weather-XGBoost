@@ -1,4 +1,4 @@
-# Weather Observatory | CMSE 881
+# Weather Observatory | CSE 881
 
 An interactive Streamlit dashboard for hourly weather exploration and rainfall classification using a 30-feature XGBoost model trained on historical Brazilian weather-station data.
 
@@ -143,7 +143,7 @@ Create an empty repository and, from this folder, run:
 ```bash
 git init
 git add .
-git commit -m "Initial CMSE 881 weather dashboard"
+git commit -m "Initial CSE 881 weather dashboard"
 git branch -M main
 git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
 git push -u origin main
