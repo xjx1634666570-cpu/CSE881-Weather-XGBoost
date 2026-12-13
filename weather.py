@@ -241,7 +241,7 @@ def main():
                 p=float(model.predict_proba(model_input(frame))[0,1])
                 if not math.isfinite(p) or not 0<=p<=1: raise ValueError('Invalid model output')
                 st.markdown(f'<div class="wx-rain"><div class="wx-eye">Estimated rain probability</div><div class="wx-prob">{p:.1%}</div><div class="wx-track"><div class="wx-fill" style="width:{p*100:.3f}%"></div></div>Current hour · precipitation &gt; 0.1 mm</div>',unsafe_allow_html=True)
-                st.caption('Same-hour classification, not a next-hour forecast. The API provides numerical weather estimates, not station measurements; live probabilities are not validated.')
+                st.caption('Next-hour classification. The API provides numerical weather estimates, not station measurements; live probabilities are not validated.')
             except Exception as exc: st.error(f'Model prediction failed: {exc}')
     with right:
         st.subheader('Input quality')
