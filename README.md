@@ -2,8 +2,7 @@
 
 An interactive Streamlit dashboard for hourly weather exploration and rainfall classification using a 32-feature XGBoost model trained on historical Brazilian weather-station data.
 
-Link: https://cmse881-weather-xgboost-afsm3x4ck3k2woxcgcqghx.streamlit.app/
-
+Link: https://cse881-weather-xgboost-111.streamlit.app/
 Dataset Link: https://www.kaggle.com/datasets/PROPPG-PPG/hourly-weather-surface-brazil-southeast-region/data
 
 ## Features
