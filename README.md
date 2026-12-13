@@ -1,6 +1,6 @@
 # Weather Observatory | CSE 881
 
-An interactive Streamlit dashboard for hourly weather exploration and rainfall classification using a 30-feature XGBoost model trained on historical Brazilian weather-station data.
+An interactive Streamlit dashboard for hourly weather exploration and rainfall classification using a 32-feature XGBoost model trained on historical Brazilian weather-station data.
 
 Link: https://cmse881-weather-xgboost-afsm3x4ck3k2woxcgcqghx.streamlit.app/
 
@@ -11,7 +11,7 @@ Dataset Link: https://www.kaggle.com/datasets/PROPPG-PPG/hourly-weather-surface-
 - Select a country, state/province and city, or search a city manually.
 - Retrieve recent hourly numerical weather estimates from Open-Meteo (no API key for the public non-commercial endpoint).
 - Display the selected location's local time, including daylight saving time where applicable.
-- Construct the exact 30 model features in the original training-column order. The model's hour and month remain in UTC.
+- Construct the exact 32 model features in the original training-column order. The model's hour and month remain in UTC.
 - Show estimated same-hour rain probability, input completeness, and exportable CSV data.
 
 ## Project structure
@@ -20,7 +20,7 @@ Dataset Link: https://www.kaggle.com/datasets/PROPPG-PPG/hourly-weather-surface-
 .
 ├── CSE881.ipynb                # Original EDA, preprocessing, model comparison, saved results
 ├── weather.py                  # Streamlit dashboard and inference
-├── train_xgboost_30.py         # Standalone XGBoost training and model export
+├── train_xgboost_32.py         # Standalone XGBoost training and model export
 ├── requirements.txt            # App and training dependencies
 ├── requirements-notebook.txt   # Additional notebook dependencies
 ├── processed/                  # Local processed data (not tracked)
@@ -29,7 +29,7 @@ Dataset Link: https://www.kaggle.com/datasets/PROPPG-PPG/hourly-weather-surface-
 └── .gitignore
 ```
 
-The trained artifact, `rain_xgboost_30.json`, must be placed in the repository root. **Neither the trained model nor the original datasets are included in this source package.** Weather retrieval works without the model; ML probabilities appear only after a compatible model is supplied.
+The trained artifact, `rain_xgboost_32.json`, must be placed in the repository root. **Neither the trained model nor the original datasets are included in this source package.** Weather retrieval works without the model; ML probabilities appear only after a compatible model is supplied.
 
 ## Quick start
 
@@ -53,7 +53,7 @@ python -m streamlit run weather.py
 If the original notebook's XGBoost cell has already been run and `xgb_m` is still in memory, run the following in the notebook with the repository root as working directory:
 
 ```python
-xgb_m.save_model("rain_xgboost_30.json")
+xgb_m.save_model("rain_xgboost_32.json")
 ```
 
 ### Option B: Retrain from processed samples
@@ -61,12 +61,12 @@ xgb_m.save_model("rain_xgboost_30.json")
 Copy the original `train_sample.parquet` and `test_sample.parquet` into `processed/`. Then run:
 
 ```bash
-python train_xgboost_30.py
+python train_xgboost_32.py
 ```
 
-The script uses the notebook's exact 30-feature schema and XGBoost hyperparameters (300 trees, learning rate 0.1, max depth 6, subsample 0.8, colsample_bytree 0.8, histogram tree method, seed 654). It prints ROC-AUC and average precision and writes `rain_xgboost_30.json`.
+The script uses the notebook's exact 32-feature schema and XGBoost hyperparameters (320 trees, learning rate 0.1, max depth 6, subsample 0.8, colsample_bytree 0.8, histogram tree method, seed 654). It prints ROC-AUC and average precision and writes `rain_xgboost_32.json`.
 
-For a different processed-data directory, run `python train_xgboost_30.py --data-dir PATH`.
+For a different processed-data directory, run `python train_xgboost_32.py --data-dir PATH`.
 
 ### Option C: Recreate processed data from the raw dataset
 
