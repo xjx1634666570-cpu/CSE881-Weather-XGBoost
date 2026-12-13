@@ -22,9 +22,7 @@ Dataset Link: https://www.kaggle.com/datasets/PROPPG-PPG/hourly-weather-surface-
 ├── weather.py                  # Streamlit dashboard and inference
 ├── train_xgboost_32.py         # Standalone XGBoost training and model export
 ├── requirements.txt            # App and training dependencies
-├── requirements-notebook.txt   # Additional notebook dependencies
 ├── processed/                  # Local processed data (not tracked)
-├── tests/test_weather.py       # Offline feature and time-zone tests
 ├── .streamlit/config.toml       # Dashboard theme
 └── .gitignore
 ```
