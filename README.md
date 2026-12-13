@@ -23,8 +23,8 @@ Dataset Link: https://www.kaggle.com/datasets/PROPPG-PPG/hourly-weather-surface-
 ├── train_xgboost_32.py         # Standalone XGBoost training and model export
 ├── requirements.txt            # App and training dependencies
 ├── processed/                  # Local processed data (not tracked)
-├── .streamlit/config.toml       # Dashboard theme
-├──rain_xgboost_32.json
+├── .streamlit/config.toml      # Dashboard theme
+├── rain_xgboost_32.json        # XGBoost model 
 └── .gitignore
 ```
 
