@@ -4,6 +4,8 @@ An interactive Streamlit dashboard for hourly weather exploration and rainfall c
 
 Link: https://cmse881-weather-xgboost-afsm3x4ck3k2woxcgcqghx.streamlit.app/
 
+Dataset Link: https://www.kaggle.com/datasets/PROPPG-PPG/hourly-weather-surface-brazil-southeast-region/data
+
 ## Features
 
 - Select a country, state/province and city, or search a city manually.
