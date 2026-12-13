@@ -116,7 +116,7 @@ Training and test samples in the original experiment contain 500,000 and 200,000
 | Wind (5) | wdir_sin, wdir_cos, wind_u, wind_v, gust_minus_speed |
 | Moisture (2) | dewpoint_gap, spec_humidity |
 | Historical precipitation (3) | rain_lag1, rain_last3h, precip_lag1 |
-| Weather changes (8) | pres_change_1h, pres_change_3h, pres_change_12h, hum_change_1h, hum_change_3h, temp_change_1h, temp_change_3h, rad_change_1h |
+| Weather changes (8) | pres_change_1h, pres_change_3h, pres_change_12h, hum_change_1h, hum_change_3h, temp_change_1h, temp_change_3h, rad_change_1h, rain_now, precip_now |
 
 The UI maps its short names to the original Portuguese column names where necessary. Historical features use exact hourly UTC timestamps. XGBoost handles remaining missing values natively. The local `datetime` column is for display/export only, not a model feature.
 
