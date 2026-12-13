@@ -47,27 +47,7 @@ python -m streamlit run weather.py
 
 ## Train or export the model
 
-### Option A: Export the existing notebook model
-
-If the original notebook's XGBoost cell has already been run and `xgb_m` is still in memory, run the following in the notebook with the repository root as working directory:
-
-```python
-xgb_m.save_model("rain_xgboost_32.json")
-```
-
-### Option B: Retrain from processed samples
-
-Copy the original `train_sample.parquet` and `test_sample.parquet` into `processed/`. Then run:
-
-```bash
-python train_xgboost_32.py
-```
-
-The script uses the notebook's exact 32-feature schema and XGBoost hyperparameters (320 trees, learning rate 0.1, max depth 6, subsample 0.8, colsample_bytree 0.8, histogram tree method, seed 654). It prints ROC-AUC and average precision and writes `rain_xgboost_32.json`.
-
-For a different processed-data directory, run `python train_xgboost_32.py --data-dir PATH`.
-
-### Option C: Recreate processed data from the raw dataset
+Recreate processed data from the raw dataset
 
 Install the notebook dependencies and open the notebook:
 
