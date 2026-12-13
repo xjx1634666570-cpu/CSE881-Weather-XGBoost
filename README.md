@@ -2,6 +2,8 @@
 
 An interactive Streamlit dashboard for hourly weather exploration and rainfall classification using a 30-feature XGBoost model trained on historical Brazilian weather-station data.
 
+Link: https://cmse881-weather-xgboost-afsm3x4ck3k2woxcgcqghx.streamlit.app/
+
 ## Features
 
 - Select a country, state/province and city, or search a city manually.
