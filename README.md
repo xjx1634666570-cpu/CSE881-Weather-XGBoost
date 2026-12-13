@@ -12,7 +12,7 @@ Dataset Link: https://www.kaggle.com/datasets/PROPPG-PPG/hourly-weather-surface-
 - Retrieve recent hourly numerical weather estimates from Open-Meteo (no API key for the public non-commercial endpoint).
 - Display the selected location's local time, including daylight saving time where applicable.
 - Construct the exact 32 model features in the original training-column order. The model's hour and month remain in UTC.
-- Show estimated same-hour rain probability, input completeness, and exportable CSV data.
+- Show estimated next-hour rain probability, input completeness, and exportable CSV data.
 
 ## Project structure
 
