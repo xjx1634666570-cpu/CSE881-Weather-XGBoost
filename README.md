@@ -24,6 +24,7 @@ Dataset Link: https://www.kaggle.com/datasets/PROPPG-PPG/hourly-weather-surface-
 ├── requirements.txt            # App and training dependencies
 ├── processed/                  # Local processed data (not tracked)
 ├── .streamlit/config.toml       # Dashboard theme
+├──rain_xgboost_32.json
 └── .gitignore
 ```
 
